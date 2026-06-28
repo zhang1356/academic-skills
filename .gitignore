@@ -1,0 +1,46 @@
+# Local backups and temporary files
+*_backup*/
+backup*/
+*.bak
+*.bak-*
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Secrets and local environment
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+*apikey*
+*api_key*
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.db
+*.log
+logs/
+
+# Generated or private documents
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+
+# Python and OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# External dependency bundles should not be committed here
+academic-research-skills/
+agent-reach/
+nature-skills/
+PaperSpine/
+paperjury/
+excluded_external_dependencies/
